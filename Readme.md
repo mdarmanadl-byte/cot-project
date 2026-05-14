@@ -74,8 +74,7 @@ cot-project/
 ```
 
 ![File Structure](filestructure.png)
-here is output and  iamge of server
-![filestructure](filestructure.png)
+
 ```
 
 ---
@@ -98,8 +97,8 @@ here is output and  iamge of server
 # Correlated OT Relation
 
 The implementation uses correlated messages:
-
-m_1 = m_0 + \Delta \pmod q
+m1 = m0 + Δ (mod q)
+α + β = ab (mod q)
 
 where:
 
