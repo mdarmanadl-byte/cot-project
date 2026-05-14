@@ -1,0 +1,3 @@
+ScalarMessage.value max_size:32
+OTMessage.m0 max_size:32
+OTMessage.m1 max_size:32

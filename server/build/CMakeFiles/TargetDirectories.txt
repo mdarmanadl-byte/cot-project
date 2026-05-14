@@ -1,0 +1,3 @@
+/home/arman/cot-project/server/build/CMakeFiles/server.dir
+/home/arman/cot-project/server/build/CMakeFiles/edit_cache.dir
+/home/arman/cot-project/server/build/CMakeFiles/rebuild_cache.dir

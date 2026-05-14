@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+message ScalarMessage {
+    bytes value = 1;
+}
+
+message ChoiceMessage {
+    uint32 choice = 1;
+}
+
+message OTMessage {
+    bytes m0 = 1;
+    bytes m1 = 2;
+}
