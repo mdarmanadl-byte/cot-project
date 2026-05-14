@@ -46,7 +46,9 @@ The system demonstrates:
 
 # Project Structure
 
+# Project Structure
 
+```text
 cot-project/
 ├── client/
 │   ├── src/
@@ -69,7 +71,9 @@ cot-project/
 │   └── cot.options
 │
 └── README.md
+```
 
+![File Structure](filestructure.png)
 here is output and  iamge of server
 ![filestructure](filestructure.png)
 ```
@@ -213,9 +217,11 @@ node src/main.js
 
 ## Server
 
+
+![Server Output](server.png)
+
 ```text
-here is output and  iamge of server
-![server](server.png)
+
 Server listening on port 9000...
 Client connected!
 
@@ -238,10 +244,10 @@ m1:
 ---
 
 ## Client
-
-```text
-here is output and  iamge of client
 ![client](client.png)
+```text
+
+
 
 Client multiplicative share:
 ...
@@ -304,3 +310,6 @@ Production systems should replace it with a cryptographically secure RNG.
 # Author
 
 Arman
+## Disclaimer
+
+This project is an educational prototype and is not production secure.
